@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* DARK MODE (DEFAULT) - UNTOUCHED & PRESERVED EXACTLY */
+    --bg-os: #080908;
+    --bg-surface: #111311;
+    --bg-surface-2: #171917;
+    --bg-sidebar: #111311;
+    --bg-terminal: #080908;
+    --bg-nav-active: #171917;
+    --text-primary: #F5F5E8;
+    --text-secondary: #A0A298;
+    --text-muted: #686B62;
+    --border-subtle: #252A25;
+    --border-strong: #384038;
+    --accent-lime: #32F05A;
+    --accent-lime-hover: #28d94e;
+    --accent-lime-dark: #32F05A;
+    --accent-lime-text: #080908;
+    --accent-violet: #32F05A;
+    --accent-emerald: #32F05A;
+    --accent-orange: #32F05A;
+    --accent-yellow: #32F05A;
+    --accent-pink: #32F05A;
+    --grid-line: rgba(245, 245, 232, 0.035);
+    --scrollbar-thumb: #252A25;
+  }
+
+  html.light {
+    /* 🟢 TERMINAL / FOREST OS MODE (DEVELOPER & AI LAB THEME) */
+    --bg-os: #0E1713;                /* Main Background - Dark Forest Green */
+    --bg-surface: #182820;           /* Main Cards Surface */
+    --bg-surface-2: #1D3127;         /* Secondary Surface / Capsules */
+    --bg-sidebar: #14221B;           /* Navigation Sidebar */
+    --bg-terminal: #0E1713;          /* Terminal Box Canvas */
+    --bg-nav-active: #213A2E;        /* Active Navigation Item */
+    
+    --text-primary: #E8F0EB;         /* High Contrast Off-white/Greenish Text */
+    --text-secondary: #9CAF9F;       /* Secondary Text - Muted Sage Green */
+    --text-muted: #657B69;           /* Muted Text / Subtext */
+    
+    --border-subtle: #294236;        /* Subtle Border Lines */
+    --border-strong: #3A5B4B;        /* Strong Borders */
+    
+    --accent-lime: #32F05A;          /* Electric Matrix Lime Accent */
+    --accent-lime-hover: #28D94E;    /* Hover Accent */
+    --accent-lime-dark: #32F05A;     /* Dark Accent */
+    --accent-lime-text: #0E1713;     /* Text on Solid Green Elements */
+    
+    --accent-violet: #32F05A;
+    --accent-emerald: #32F05A;
+    --accent-orange: #32F05A;
+    --accent-yellow: #32F05A;
+    --accent-pink: #32F05A;
+    
+    --grid-line: rgba(50, 240, 90, 0.045); /* Subtle Matrix Grid Lines */
+    --scrollbar-thumb: #294236;
+  }
+
+  body {
+    background-color: var(--bg-os);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  }
+
+  [dir="rtl"] body, [dir="rtl"] {
+    font-family: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', 'IBM Plex Sans Arabic', sans-serif;
+  }
+  
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6 {
+    font-family: 'IBM Plex Sans Arabic', 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Custom Font Family Utilities */
+.font-display {
+  font-family: 'Space Grotesk', 'IBM Plex Sans Arabic', sans-serif !important;
+}
+
+[dir="rtl"] .font-display {
+  font-family: 'IBM Plex Sans Arabic', 'Space Grotesk', sans-serif !important;
+}
+
+.font-sans-body {
+  font-family: 'Inter', 'IBM Plex Sans Arabic', sans-serif !important;
+}
+
+[dir="rtl"] .font-sans-body {
+  font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif !important;
+  line-height: 1.65;
+}
+
+.font-mono-tech, .font-mono-sys {
+  font-family: 'IBM Plex Mono', monospace !important;
+}
+
+/* Highlight Marker Pattern */
+.highlight-neon {
+  background-color: var(--accent-lime);
+  color: var(--accent-lime-text);
+  padding: 0.1rem 0.45rem;
+  font-weight: 800;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+/* Subtle Grid Background Pattern */
+.os-grid-bg {
+  background-color: var(--bg-os);
+  background-image: 
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-position: center center;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-os);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-lime);
+}
+
+/* Marquee Animation */
+@keyframes os-marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes os-marquee-rtl {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: 200%;
+  animation: os-marquee 25s linear infinite;
+}
+
+[dir="rtl"] .animate-marquee {
+  animation: os-marquee-rtl 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Theme Transitions */
+.theme-transition {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Terminal / Forest Mode Specific Enhancements */
+html.light .highlight-neon {
+  background-color: #32F05A;
+  color: #0E1713;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+}
+
+html.light .shadow-2xl,
+html.light .shadow-xl,
+html.light .shadow-lg {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Modal Overlay Backdrop in Terminal Mode */
+html.light .fixed.inset-0.bg-black\/85,
+html.light .fixed.inset-0.bg-black\/70 {
+  background-color: rgba(6, 12, 9, 0.75) !important;
+}
+
+/* Printable CV Executive Summary PDF Formatting */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  header, nav, aside, footer, button, .os-grid-bg, [role="dialog"] > div > div:first-child {
+    display: none !important;
+  }
+  [role="dialog"] {
+    position: static !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+  [role="dialog"] > div {
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+  * {
+    color: #111827 !important;
+    background: transparent !important;
+    border-color: #e5e7eb !important;
+    box-shadow: none !important;
+  }
+}
