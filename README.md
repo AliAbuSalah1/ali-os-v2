@@ -1,81 +1,354 @@
-# Ali Abu Salah — Personal Portfolio
+# 🖥️ ALI OS v2.0
 
-> Personal portfolio website showcasing my work, projects, skills, and experience in **Artificial Intelligence, Data Science, and Software Development**.
+> **نظام تشغيل شخصي تفاعلي — Personal Interactive Portfolio OS**
 
-## 🌐 About
+**ALI OS v2.0** هو موقع شخصي تفاعلي مصمم ليكون أكثر من مجرد Portfolio تقليدي.
+المشروع يحوّل السيرة الذاتية، المشاريع، المهارات، والخبرات التقنية إلى تجربة تشبه **نظام تشغيل حديث** يمكن للزائر التفاعل معه واستكشافه.
 
-This is my personal portfolio website, built to showcase my journey as an **AI & Data Science student and developer**.
+🌐 **Live Demo:**
+https://ali-os-v2.vercel.app/
 
-The website highlights my technical skills, selected projects, experience, and interests in building practical solutions using AI and modern web technologies.
+---
 
-## 🚀 Highlights
+## 👨‍💻 عن المشروع
 
-* 👨‍💻 Personal introduction and professional profile
-* 🧠 Artificial Intelligence & Data Science projects
-* 📊 Data analysis and visualization projects
-* 💻 Full-stack development projects
-* 🛠️ Technical skills and technologies
-* 📁 Selected projects and case studies
-* 🔗 Links to my professional profiles
+تم تطوير **ALI OS** كواجهة شخصية لعرض الهوية التقنية والمشاريع في مجال:
 
-## 🧰 Tech Stack
+* 🤖 الذكاء الاصطناعي
+* 📊 علم البيانات
+* 🧠 تعلم الآلة
+* 👁️ الرؤية الحاسوبية
+* 🌐 تطوير تطبيقات الويب
+* ⚙️ هندسة أنظمة الذكاء الاصطناعي
 
-### Frontend
+بدلًا من تقديم المعلومات في صفحات Portfolio تقليدية، يعتمد المشروع على مفهوم **Operating System Interface** بحيث يستطيع المستخدم التنقل بين أقسام الموقع وكأنه يتعامل مع نظام تشغيل.
 
-* React
-* TypeScript
-* Vite
-* Tailwind CSS
+---
 
-### AI & Data
+## ✨ المميزات
+
+### 🖥️ تجربة نظام تشغيل تفاعلية
+
+واجهة مستوحاة من أنظمة التشغيل الحديثة، مع:
+
+* Desktop Interface
+* Windows
+* Navigation
+* Interactive Components
+* Animations
+* Dynamic UI
+
+### 👤 الملف الشخصي
+
+يعرض الموقع معلومات عن:
+
+* من أنا
+* التخصص
+* الاهتمامات التقنية
+* المهارات
+* المسار الأكاديمي والمهني
+
+### 🚀 المشاريع
+
+قسم مخصص لعرض المشاريع التقنية، مع التركيز على المشاريع المرتبطة بالذكاء الاصطناعي والبيانات وتطوير البرمجيات.
+
+### 🧠 المهارات التقنية
+
+عرض التقنيات والأدوات المستخدمة في:
+
+**Artificial Intelligence**
+
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* Generative AI
+* Large Language Models
+
+**Data Science**
 
 * Python
 * Pandas
 * NumPy
 * Scikit-learn
-* Computer Vision
-* Generative AI
-* Machine Learning
+* SQL
 
-### Backend & Database
+**Web Development**
 
+* React
+* TypeScript
 * Node.js
-* FastAPI
+* Vite
 * PostgreSQL
-* Firebase
-* Supabase
 
-### Tools
+**AI Engineering**
 
-* Git & GitHub
-* Docker
-* Power BI
-* Excel
-* Streamlit
+* FastAPI
+* RAG
+* Vector Databases
+* APIs
+* AI Integration
 
-## 📌 Featured Projects
+### 📱 Responsive Design
 
-Some of the projects showcased in my portfolio include:
+الموقع مصمم ليعمل على مختلف أحجام الشاشات:
 
-* **AI & Data Science Projects**
-* **Computer Vision & Damage Detection**
-* **RAG Applications**
-* **NL2SQL Systems**
-* **Smart E-Commerce AI**
-* **Data Analysis & Visualization Projects**
-
-## 🔗 Links
-
-* **Portfolio:** [Visit my website](#)
-* **GitHub:** [AliAbuSalah1](https://github.com/AliAbuSalah1)
-* **LinkedIn:** [Ali Abu Salah](https://www.linkedin.com/in/ali-ai-ds/)
-
-## 📫 Contact
-
-If you'd like to collaborate, discuss a project, or connect with me, feel free to reach out through my LinkedIn or GitHub profile.
+* 💻 Desktop
+* 💻 Laptop
+* 📱 Mobile
+* 📱 Tablet
 
 ---
 
-### Built with curiosity, code, and AI.
+# 🛠️ التقنيات المستخدمة
 
-**Ali Abu Salah**
+| التقنية       | الاستخدام                      |
+| ------------- | ------------------------------ |
+| ⚛️ React      | بناء واجهة المستخدم            |
+| 🔷 TypeScript | كتابة كود أكثر أمانًا وتنظيمًا |
+| ⚡ Vite        | تطوير وبناء المشروع            |
+| 🟢 Node.js    | تشغيل البيئة الخلفية والأدوات  |
+| 🎨 CSS        | تصميم الواجهة والحركات         |
+| ▲ Vercel      | نشر واستضافة المشروع           |
+
+---
+
+# 📂 هيكل المشروع
+
+بنية المشروع تعتمد على فصل المكونات والملفات لتسهيل التطوير والصيانة.
+
+```text
+ali-os-v2/
+│
+├── public/
+│   └── assets/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   └── ...
+│
+├── server.ts
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── index.html
+└── README.md
+```
+
+> قد تختلف بعض الملفات أو المجلدات حسب آخر نسخة من المشروع.
+
+---
+
+# 🚀 تشغيل المشروع محليًا
+
+## 1️⃣ استنساخ المستودع
+
+```bash
+git clone https://github.com/AliAbuSalah1/ali-os-v2.git
+```
+
+ثم:
+
+```bash
+cd ali-os-v2
+```
+
+---
+
+## 2️⃣ تثبيت Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 3️⃣ تشغيل المشروع
+
+```bash
+npm run dev
+```
+
+بعد تشغيل المشروع، افتح:
+
+```text
+http://localhost:3000
+```
+
+أو المنفذ الذي يظهر في Terminal.
+
+---
+
+# 📦 أوامر المشروع
+
+### تشغيل بيئة التطوير
+
+```bash
+npm run dev
+```
+
+### بناء المشروع للإنتاج
+
+```bash
+npm run build
+```
+
+### تشغيل نسخة الإنتاج
+
+```bash
+npm start
+```
+
+> الأوامر المتاحة تعتمد على scripts الموجودة حاليًا في `package.json`.
+
+---
+
+# 🌐 النشر
+
+تم نشر المشروع باستخدام **Vercel**.
+
+يمكن الوصول إلى النسخة الحالية من خلال:
+
+**ALI OS v2.0**
+
+https://ali-os-v2.vercel.app/
+
+---
+
+# 🎯 أهداف المشروع
+
+تم إنشاء ALI OS بهدف:
+
+1. بناء Portfolio مختلف عن المواقع التقليدية.
+2. عرض المهارات والمشاريع بطريقة تفاعلية.
+3. تجربة أفكار جديدة في تصميم واجهات المستخدم.
+4. دمج التصميم مع البرمجة والذكاء الاصطناعي.
+5. بناء هوية رقمية شخصية قابلة للتطوير.
+6. تقديم المشاريع التقنية بطريقة أكثر تفاعلية واحترافية.
+
+---
+
+# 🧠 المشاريع والتخصصات
+
+يركز Portfolio على مشاريع في عدة مجالات، منها:
+
+### 🤖 Artificial Intelligence
+
+تطوير حلول تعتمد على الذكاء الاصطناعي وتعلم الآلة.
+
+### 👁️ Computer Vision
+
+بناء أنظمة قادرة على تحليل وفهم الصور والفيديو باستخدام تقنيات الرؤية الحاسوبية.
+
+### 📊 Data Science
+
+تحليل البيانات، استخراج الأنماط، وبناء نماذج تنبؤية.
+
+### 🧠 Generative AI
+
+دمج نماذج اللغة الكبيرة وتقنيات الذكاء الاصطناعي التوليدي داخل التطبيقات.
+
+### 🌐 AI Applications
+
+تحويل نماذج الذكاء الاصطناعي إلى تطبيقات عملية قابلة للاستخدام.
+
+---
+
+# 🔮 التطوير المستقبلي
+
+ALI OS مشروع قابل للتطوير، ومن المخطط إضافة المزيد من الخصائص مستقبلًا، مثل:
+
+* [ ] تحسين تجربة الهاتف Mobile UX
+* [ ] إضافة المزيد من المشاريع
+* [ ] صفحات تفصيلية للمشاريع
+* [ ] Case Studies للمشاريع
+* [ ] تحسين SEO
+* [ ] إضافة Sitemap
+* [ ] إضافة Schema Markup
+* [ ] تحسين الأداء
+* [ ] إضافة المزيد من التفاعلات
+* [ ] تطوير نظام Windows داخلي أكثر تقدمًا
+* [ ] إضافة المزيد من الرسوميات والـ Animations
+
+---
+
+# 🔐 البيئة والمتغيرات السرية
+
+إذا كان المشروع يستخدم Environment Variables، يجب إنشاء ملف:
+
+```text
+.env
+```
+
+وإضافة المتغيرات المطلوبة حسب إعدادات المشروع.
+
+⚠️ **لا تقم برفع ملف `.env` إلى GitHub إذا كان يحتوي على API Keys أو معلومات سرية.**
+
+تأكد من وجود:
+
+```text
+.env
+```
+
+داخل:
+
+```text
+.gitignore
+```
+
+---
+
+# 🤝 المساهمة
+
+هذا المشروع هو Portfolio شخصي، ولكن الاقتراحات والأفكار مرحب بها.
+
+إذا وجدت مشكلة أو لديك اقتراح لتحسين المشروع:
+
+1. افتح Issue.
+2. وضّح المشكلة أو الاقتراح.
+3. أضف تفاصيل تساعد على إعادة إنتاج المشكلة إن كانت تقنية.
+
+---
+
+# 📄 الترخيص
+
+هذا المشروع مخصص للاستخدام الشخصي والمهني كـ Portfolio.
+
+يرجى عدم إعادة استخدام المحتوى الشخصي أو الهوية البصرية أو المشاريع المعروضة دون إذن.
+
+---
+
+# 👨‍💻 المطور
+
+## Ali Abu Salah
+
+**AI Engineer | Data Scientist | Computer Vision**
+
+مهتم ببناء حلول عملية باستخدام:
+
+> Artificial Intelligence • Machine Learning • Computer Vision • Data Science • Generative AI
+
+### 🌐 Portfolio
+
+https://ali-os-v2.vercel.app/
+
+### 💻 GitHub
+
+https://github.com/AliAbuSalah1
+
+### 💼 LinkedIn
+
+https://www.linkedin.com/in/ali-ai-ds/
+
+---
+
+<div align="center">
+
+### 🖥️ ALI OS v2.0
+
+**Turning a Portfolio into an Experience.**
+
+⭐ إذا أعجبك المشروع، لا تنسَ إعطاء المستودع Star
+
+</div>
